@@ -1,0 +1,6 @@
+torch>=2.2
+numpy>=1.26
+onnx>=1.16
+onnxruntime>=1.18
+onnxscript>=0.1
+pytest>=8

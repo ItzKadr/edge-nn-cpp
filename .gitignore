@@ -1,0 +1,7 @@
+cpp/build/
+cpp/build-*/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.stackdump
+enn_test_garbage.bin
