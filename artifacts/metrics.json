@@ -1,0 +1,41 @@
+{
+  "test_acc": 0.871,
+  "params": 2532,
+  "epochs": 25,
+  "train_seconds": 20.0,
+  "bn_fold_max_abs_err": 2.6940816830745007e-06,
+  "onnx_max_abs_err": 3.814697265625e-06,
+  "classes": [
+    "normal",
+    "imbalance",
+    "misalignment",
+    "bearing_fault"
+  ],
+  "confusion": [
+    [
+      390,
+      60,
+      11,
+      39
+    ],
+    [
+      72,
+      416,
+      3,
+      9
+    ],
+    [
+      23,
+      1,
+      472,
+      4
+    ],
+    [
+      26,
+      8,
+      2,
+      464
+    ]
+  ],
+  "enn_bytes": 9804
+}
